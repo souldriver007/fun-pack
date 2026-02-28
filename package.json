@@ -1,0 +1,31 @@
+{
+  "name": "fun-pack",
+  "version": "1.1.0",
+  "description": "Seven stress-relief MCP tools for Claude Desktop. Jokes, roasts, memes, hype & more. By SoulDriver.",
+  "main": "server/index.js",
+  "author": "SoulDriver <hello@souldriver.com.au>",
+  "license": "MIT",
+  "homepage": "https://souldriver.com.au/karp-tools.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/souldriver007/fun-pack"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "fun",
+    "entertainment",
+    "desktop-extension",
+    "souldriver",
+    "meme",
+    "jokes"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "node scripts/build_mcpb.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

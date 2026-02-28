@@ -1,0 +1,19 @@
+{
+  "templates": {
+    "drake":     { "slug": "drake",           "name": "Drake",                "panels": 2, "best_for": "Choosing between options" },
+    "fine":      { "slug": "fine",            "name": "This Is Fine",         "panels": 1, "best_for": "Everything is broken" },
+    "dbg":       { "slug": "dbg",             "name": "Distracted Boyfriend", "panels": 3, "best_for": "Priorities gone wrong" },
+    "brain":     { "slug": "brain",           "name": "Expanding Brain",      "panels": 4, "best_for": "Escalating intelligence" },
+    "cmm":       { "slug": "cmm",             "name": "Change My Mind",       "panels": 1, "best_for": "Hot takes" },
+    "mordor":    { "slug": "mordor",          "name": "One Does Not Simply",  "panels": 1, "best_for": "Difficulty warnings" },
+    "slap":      { "slug": "slap",            "name": "Batman Slapping Robin","panels": 2, "best_for": "Reality checks" },
+    "buttons":   { "slug": "buttons",         "name": "Two Buttons",          "panels": 2, "best_for": "Impossible choices" },
+    "pigeon":    { "slug": "pigeon",          "name": "Is This a Pigeon?",    "panels": 2, "best_for": "Misidentification" },
+    "pikachu":   { "slug": "pikachu",         "name": "Surprised Pikachu",    "panels": 1, "best_for": "Obvious outcomes" },
+    "stonks":    { "slug": "stonks",          "name": "Stonks",               "panels": 1, "best_for": "Questionable success" },
+    "disaster":  { "slug": "disaster",        "name": "Disaster Girl",        "panels": 1, "best_for": "Enjoying chaos" },
+    "rollsafe":  { "slug": "rollsafe",        "name": "Roll Safe",            "panels": 1, "best_for": "Flawed logic" },
+    "astronaut": { "slug": "always-has-been", "name": "Always Has Been",      "panels": 2, "best_for": "Revelations" },
+    "panik":     { "slug": "panik",           "name": "Panik Kalm Panik",     "panels": 3, "best_for": "Emotional rollercoaster" }
+  }
+}

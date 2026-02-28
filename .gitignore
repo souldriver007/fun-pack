@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/fun_pack_log.json
+*.mcpb
+.DS_Store
+Thumbs.db
