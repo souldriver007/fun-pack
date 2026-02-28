@@ -24,9 +24,22 @@ It's the tool you didn't know you needed until Claude delivers a perfectly timed
 
 ## Install
 
-### Option 1: Claude Desktop Config (Recommended)
+### Option 1: Extensions (Recommended)
 
-1. Clone or download this repo
+1. Download `fun-pack.mcpb` from [Releases](https://github.com/souldriver007/fun-pack/releases)
+2. Open Claude Desktop → **Settings** → **Extensions** → **Advanced**
+3. Click **Install Extension** → select the `.mcpb` file
+4. Toggle to **enable** → Done
+5. Go get roasted.
+
+### Option 2: Git Clone + Config (Developers)
+
+1. Clone this repo:
+```bash
+git clone https://github.com/souldriver007/fun-pack.git
+cd fun-pack && npm install
+```
+
 2. Add to your Claude Desktop config (`claude_desktop_config.json`):
 
 ```json
@@ -41,14 +54,9 @@ It's the tool you didn't know you needed until Claude delivers a perfectly timed
 ```
 
 3. Restart Claude Desktop
-4. Start asking for jokes, roasts, and memes
 
-### Option 2: .mcpb Bundle
-
-1. Download `fun-pack.mcpb` from [Releases](https://github.com/souldriver007/fun-pack/releases)
-2. Double-click the file
-3. Claude Desktop installs it automatically
-4. That's it. Go get roasted.
+> ⚠️ **Windows MSIX note:** The "Edit Config" button in Claude Desktop may open the wrong file. The real config location is:
+> `%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude\claude_desktop_config.json`
 
 ## What It Looks Like
 
